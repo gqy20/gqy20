@@ -1,5 +1,9 @@
 # 👋 你好！我是 gqy20
 
+葛庆宇 · Qingyu Ge · [个人主页](https://home.gqy20.top/) · [开源项目](https://home.gqy20.top/projects/) · [博客](https://home.gqy20.top/blog/)
+
+喜欢构建有趣而实用的工具，探索 AI Agent、开发者工具与开源实践。
+
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=4000&pause=1000&color=2E8B57&center=true&vCenter=true&multiline=true&width=600&height=100&lines=AI驱动工具开发者;开源爱好者" alt="Title"/>
 </div>
